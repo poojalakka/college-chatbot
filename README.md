@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # JIT Davangere — AI-Powered College Enquiry & Admission Platform 🎓
 
 A modern, startup-grade SaaS enquiry platform and intelligent conversational AI advisor built for **Jain Institute of Technology (JIT), Davangere** (Affiliated to VTU Belagavi, Approved by AICTE, New Delhi, NAAC Accredited & ISO 9001:2015).
@@ -91,3 +92,7 @@ npm run build
 - **COMEDK Code**: `E067`
 - **Admissions Helpline**: +91 94808 49411 / +91 94808 49412
 - **Website**: [www.jitd.in](https://www.jitd.in)
+=======
+# college-chatbot
+An AI-powered college enquiry chatbot developed for Jain Institute of Technology, Davangere. The chatbot provides instant information about admissions, courses, departments, fees, placements, scholarships, campus facilities, KCET/COMEDK admissions, and student services through an interactive conversational interface.
+>>>>>>> 293ed01e8cfc22a732bc60cf5b3bd691f9a9caa1
